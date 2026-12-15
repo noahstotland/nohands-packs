@@ -5,7 +5,8 @@
 #   scripts/publish.sh           check, sign with the real key, commit and push to main
 #
 # GitHub Pages serves main as it is, so pushing is publishing.
-# NOHANDS (default ~/nohands) is a NoHands checkout; its nohands-cli does the checks and signing.
+# The checks and signing use nohands-cli: NOHANDS_CLI if set; else one built from the NoHands checkout at NOHANDS
+# (default ~/nohands); else the one on your PATH or inside /Applications/NoHands.app (the download ships it).
 # REGISTRY_KEY (default ~/.config/nohands-packs/registry.key) is the private signing key. Never commit it.
 set -euo pipefail
 
@@ -15,8 +16,19 @@ REGISTRY_KEY="${REGISTRY_KEY:-$HOME/.config/nohands-packs/registry.key}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 
-CLI="$NOHANDS/.build/debug/nohands-cli"
-swift build --product nohands-cli --package-path "$NOHANDS" >/dev/null
+if [[ -n "${NOHANDS_CLI:-}" ]]; then
+  CLI="$NOHANDS_CLI"
+elif [[ -f "$NOHANDS/Package.swift" ]]; then
+  CLI="$NOHANDS/.build/debug/nohands-cli"
+  swift build --product nohands-cli --package-path "$NOHANDS" >/dev/null
+elif command -v nohands-cli >/dev/null; then
+  CLI="$(command -v nohands-cli)"
+elif [[ -x /Applications/NoHands.app/Contents/MacOS/nohands-cli ]]; then
+  CLI=/Applications/NoHands.app/Contents/MacOS/nohands-cli
+else
+  echo "no nohands-cli: install NoHands (it ships one), or set NOHANDS to a NoHands checkout" >&2
+  exit 1
+fi
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
