@@ -6,15 +6,14 @@ each id is listed; older files stay served so caches never point at a hash
 that is gone. The pack rules themselves are checked by
 `nohands-cli registry sign --packs`, not here.
 
-Usage: build_index.py --base-url https://host/path --serial N --out DIR
-Writes DIR/index.json and copies the listed pack files to DIR/packs/.
+Usage: build_index.py --base-url https://host/path --serial N --out FILE
+Writes the index to FILE. Pack files are served from packs/ as they are.
 """
 import argparse
 import hashlib
 import json
 import pathlib
 import re
-import shutil
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -51,11 +50,6 @@ def main():
         if m.group(1) not in newest or version_key(m.group(2)) > version_key(newest[m.group(1)][1]["version"]):
             newest[m.group(1)] = (path, pack)
 
-    out = pathlib.Path(a.out)
-    (out / "packs").mkdir(parents=True, exist_ok=True)
-    for path in PACKS.glob("*.json"):
-        shutil.copyfile(path, out / "packs" / path.name)
-
     entries = []
     for pid in sorted(newest):
         path, pack = newest[pid]
@@ -70,7 +64,7 @@ def main():
             "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
         })
     index = {"format": 1, "serial": a.serial, "packs": entries}
-    (out / "index.json").write_text(json.dumps(index, indent=2) + "\n")
+    pathlib.Path(a.out).write_text(json.dumps(index, indent=2) + "\n")
     print(f"listed {len(entries)} packs, serial {a.serial}")
 
 
