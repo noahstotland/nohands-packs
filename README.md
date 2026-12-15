@@ -8,7 +8,9 @@ https://noahstotland.github.io/nohands-packs/registry.json
 
 ## Use it
 
-Add the registry and its public key to `~/.config/nohands/config.json`:
+NoHands uses this registry by default: it installs a pack by itself when you switch to an app it covers, and **Packs > Browse…** (or `nohands-cli pack search`) lists them all. Format, rules and install checks: [App packs](https://github.com/noahstotland/nohands/blob/main/docs/app-packs.md).
+
+An older NoHands needs it named in `~/.config/nohands/config.json`:
 
 ```json
 {
@@ -17,15 +19,9 @@ Add the registry and its public key to `~/.config/nohands/config.json`:
 }
 ```
 
-Then use **Packs > Browse…** in the menu bar, or `nohands-cli pack search`. Format, rules and install checks: [App packs](https://github.com/noahstotland/nohands/blob/main/docs/app-packs.md).
-
 ## Add or update a pack
 
-1. Write the pack (`nohands-cli pack new` drafts one from an app's menus).
-2. Save it as `packs/<id>-<version>.json`. The id and version in the file must match the name. To update a pack, add a new file with a higher version and keep the old one.
-3. Optionally add a one-line description under its id in `descriptions.json`.
-4. Run `scripts/publish.sh --check`. It builds `nohands-cli` from a NoHands checkout (`~/nohands`, or set `NOHANDS`) and checks every pack against the rules the app enforces.
-5. Open a pull request.
+See [CONTRIBUTING.md](CONTRIBUTING.md): turn on **Packs > Share Packs I Make** and NoHands sends the packs it makes, or write one with `nohands-cli pack new`, check it with `scripts/publish.sh --check` and open a pull request.
 
 Packs that the maintainer's own NoHands makes and submits (`"submitPacks": true`) are merged without review: `scripts/merge-pack-prs.sh` runs every 10 minutes on the maintainer's Mac (installed with `scripts/install-auto-merge.sh`, removed with `--remove`; log in `~/Library/Logs/nohands-packs-merge.log`). It merges an open pull request only if the repo owner opened it, it only adds `packs/<id>-<version>.json` files, and main plus those files passes `scripts/publish.sh --check`; then it publishes. Everyone else's pull requests wait for review.
 
