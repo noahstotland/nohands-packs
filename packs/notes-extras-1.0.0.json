@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "id": "notes-extras",
+  "name": "Notes extras",
+  "version": "1.0.0",
+  "author": "NoHands",
+  "bundleIDs": ["com.apple.Notes"],
+  "commands": [
+    { "phrases": ["new note", "make a note"],
+      "actions": [{ "kind": "press_key", "key": "n", "modifiers": ["command"] }] },
+    { "phrases": ["new folder"],
+      "actions": [{ "kind": "press_key", "key": "n", "modifiers": ["command", "shift"] }] },
+    { "phrases": ["pin note", "unpin note"],
+      "actions": [{ "kind": "menu_item", "title": "Pin Note" }] },
+    { "phrases": ["search notes", "find a note"],
+      "actions": [{ "kind": "press_key", "key": "f", "modifiers": ["command", "option"] }] },
+    { "phrases": ["make a checklist"],
+      "actions": [{ "kind": "press_key", "key": "l", "modifiers": ["command", "shift"] }] },
+    { "phrases": ["notes help"],
+      "actions": [{ "kind": "open_url", "url": "https://support.apple.com/guide/notes/welcome/mac" }] }
+  ]
+}
