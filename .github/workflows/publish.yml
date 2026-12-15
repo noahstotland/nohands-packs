@@ -19,8 +19,12 @@ env:
 jobs:
   build:
     # Builds nohands-cli from NoHands main, so packs are checked against the rules the app enforces.
-    runs-on: macos-15
+    runs-on: macos-26
     steps:
+      - name: Use the newest Xcode (NoHands needs a recent Swift 6 compiler)
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)"
+          swift --version
       - uses: actions/checkout@v4
         with:
           path: registry
