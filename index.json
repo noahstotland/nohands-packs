@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "serial": 1797368231,
+  "packs": [
+    {
+      "id": "notes-extras",
+      "name": "Notes extras",
+      "author": "NoHands",
+      "version": "1.0.0",
+      "description": "New notes and folders, pin, search and checklists in Apple Notes.",
+      "bundleIDs": [
+        "com.apple.Notes"
+      ],
+      "url": "https://noahstotland.github.io/nohands-packs/packs/notes-extras-1.0.0.json",
+      "sha256": "704a24b084b5dff8a002fd5e37e09cbff521e35ed9a4cf1cd1921aa5c9137430"
+    }
+  ]
+}
