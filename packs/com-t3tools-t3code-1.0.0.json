@@ -1,0 +1,285 @@
+{
+  "author": "NoHands (local model)",
+  "bundleIDs": [
+    "com.t3tools.t3code"
+  ],
+  "commands": [
+    {
+      "actions": [
+        {
+          "kind": "menu_item",
+          "title": "T3 Code (Beta) > About T3 Code (Beta)"
+        }
+      ],
+      "phrases": [
+        "about t3 code",
+        "about t3 code beta"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "kind": "menu_item",
+          "title": "Window > Arrange in Front"
+        }
+      ],
+      "phrases": [
+        "arrange in front",
+        "bring front"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "kind": "menu_item",
+          "title": "Window > Bring All to Front"
+        }
+      ],
+      "phrases": [
+        "bring all front",
+        "bring all to front"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "kind": "menu_item",
+          "title": "Window > Center"
+        }
+      ],
+      "phrases": [
+        "center"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "kind": "menu_item",
+          "title": "T3 Code (Beta) > Check for Updates…"
+        }
+      ],
+      "phrases": [
+        "check for updates",
+        "check updates"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "kind": "menu_item",
+          "title": "Edit > Emoji & Symbols"
+        }
+      ],
+      "phrases": [
+        "emoji symbols"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "kind": "menu_item",
+          "title": "Window > Fill"
+        }
+      ],
+      "phrases": [
+        "fill"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "key": "r",
+          "kind": "press_key",
+          "modifiers": [
+            "command",
+            "shift"
+          ]
+        }
+      ],
+      "phrases": [
+        "force reload"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "key": "h",
+          "kind": "press_key",
+          "modifiers": [
+            "command",
+            "option"
+          ]
+        }
+      ],
+      "phrases": [
+        "hide others"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "key": "h",
+          "kind": "press_key",
+          "modifiers": [
+            "command"
+          ]
+        }
+      ],
+      "phrases": [
+        "hide t3 code",
+        "hide t3 code beta"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "key": "m",
+          "kind": "press_key",
+          "modifiers": [
+            "command",
+            "option"
+          ]
+        }
+      ],
+      "phrases": [
+        "minimize all"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "key": "v",
+          "kind": "press_key",
+          "modifiers": [
+            "command",
+            "shift"
+          ]
+        }
+      ],
+      "phrases": [
+        "paste as text",
+        "paste text"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "key": "q",
+          "kind": "press_key",
+          "modifiers": [
+            "command",
+            "option"
+          ]
+        }
+      ],
+      "phrases": [
+        "quit and keep windows",
+        "quit keep windows"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "key": "q",
+          "kind": "press_key",
+          "modifiers": [
+            "command"
+          ]
+        }
+      ],
+      "phrases": [
+        "quit t3 code",
+        "quit t3 code beta"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "key": "comma",
+          "kind": "press_key",
+          "modifiers": [
+            "command"
+          ]
+        }
+      ],
+      "phrases": [
+        "settings"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "kind": "menu_item",
+          "title": "T3 Code (Beta) > Show All"
+        }
+      ],
+      "phrases": [
+        "show all"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "kind": "menu_item",
+          "title": "Edit > Start Dictation…"
+        }
+      ],
+      "phrases": [
+        "start dictation"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "key": "i",
+          "kind": "press_key",
+          "modifiers": [
+            "command",
+            "option"
+          ]
+        }
+      ],
+      "phrases": [
+        "toggle dev tools",
+        "toggle developer tools"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "kind": "menu_item",
+          "title": "View > Toggle Full Screen"
+        }
+      ],
+      "phrases": [
+        "toggle full screen"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "kind": "menu_item",
+          "title": "Window > Zoom"
+        }
+      ],
+      "phrases": [
+        "zoom"
+      ]
+    },
+    {
+      "actions": [
+        {
+          "kind": "menu_item",
+          "title": "Window > Zoom All"
+        }
+      ],
+      "phrases": [
+        "zoom all"
+      ]
+    }
+  ],
+  "format": 1,
+  "id": "com-t3tools-t3code",
+  "name": "T3 Code (Beta)",
+  "version": "1.0.0"
+}
