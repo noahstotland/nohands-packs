@@ -31,7 +31,7 @@ trap cleanup EXIT
 
 [[ "$(git -C "$ROOT" rev-parse --abbrev-ref HEAD)" == "main" ]] || { log "the checkout at $ROOT is not on main; skipping"; exit 1; }
 
-PRS="$(gh pr list --repo "$REPO" --state open --author "$OWNER" --limit 50 \
+PRS="$(gh pr list --repo "$REPO" --state open --limit 100 \
   --json number,headRefOid,isDraft,author --jq ".[] | select(.isDraft | not) | select(.author.login == \"$OWNER\") | \"\(.number) \(.headRefOid)\"")"
 [[ -n "$PRS" ]] || exit 0
 
