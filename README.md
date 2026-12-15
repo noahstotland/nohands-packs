@@ -27,6 +27,8 @@ Then use **Packs > Browse…** in the menu bar, or `nohands-cli pack search`. Fo
 4. Run `scripts/publish.sh --check`. It builds `nohands-cli` from a NoHands checkout (`~/nohands`, or set `NOHANDS`) and checks every pack against the rules the app enforces.
 5. Open a pull request.
 
+Packs that the maintainer's own NoHands makes and submits (`"submitPacks": true`) are merged without review: `scripts/merge-pack-prs.sh` runs every 10 minutes on the maintainer's Mac (installed with `scripts/install-auto-merge.sh`, removed with `--remove`; log in `~/Library/Logs/nohands-packs-merge.log`). It merges an open pull request only if the repo owner opened it, it only adds `packs/<id>-<version>.json` files, and main plus those files passes `scripts/publish.sh --check`; then it publishes. Everyone else's pull requests wait for review.
+
 The maintainer publishes after a merge by running `scripts/publish.sh` on their Mac. It checks every pack again, builds `index.json`, signs it into `registry.json` with the private key, commits and pushes. GitHub Pages serves `main` as it is, so the push is the publish. Every publish raises the list's serial, so NoHands refuses older copies.
 
 ## How it works
