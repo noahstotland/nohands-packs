@@ -1,7 +1,19 @@
 {
   "format": 1,
-  "serial": 1797368231,
+  "serial": 1797370590,
   "packs": [
+    {
+      "id": "com-t3tools-t3code",
+      "name": "T3 Code (Beta)",
+      "author": "NoHands (local model)",
+      "version": "1.0.0",
+      "description": "",
+      "bundleIDs": [
+        "com.t3tools.t3code"
+      ],
+      "url": "https://noahstotland.github.io/nohands-packs/packs/com-t3tools-t3code-1.0.0.json",
+      "sha256": "6d20fc9fba6a80623ee82aec22b60288b98e79129b607789f46747fd6b7e9ba8"
+    },
     {
       "id": "notes-extras",
       "name": "Notes extras",
