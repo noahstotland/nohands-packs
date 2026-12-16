@@ -1,0 +1,221 @@
+{
+  "author" : "NoHands (local model)",
+  "bundleIDs" : [
+    "com.apple.SystemProfiler"
+  ],
+  "commands" : [
+    {
+      "actions" : [
+        {
+          "kind" : "menu_item",
+          "title" : "System Information > About System Information"
+        }
+      ],
+      "phrases" : [
+        "about system info",
+        "about system information"
+      ]
+    },
+    {
+      "actions" : [
+        {
+          "key" : "i",
+          "kind" : "press_key",
+          "modifiers" : [
+            "command"
+          ]
+        }
+      ],
+      "phrases" : [
+        "about this mac"
+      ]
+    },
+    {
+      "actions" : [
+        {
+          "kind" : "menu_item",
+          "title" : "Window > Arrange in Front"
+        }
+      ],
+      "phrases" : [
+        "arrange in front",
+        "bring front"
+      ]
+    },
+    {
+      "actions" : [
+        {
+          "kind" : "menu_item",
+          "title" : "Window > Bring All to Front"
+        }
+      ],
+      "phrases" : [
+        "bring all front",
+        "bring all to front"
+      ]
+    },
+    {
+      "actions" : [
+        {
+          "kind" : "menu_item",
+          "title" : "Window > Center"
+        }
+      ],
+      "phrases" : [
+        "center"
+      ]
+    },
+    {
+      "actions" : [
+        {
+          "key" : "w",
+          "kind" : "press_key",
+          "modifiers" : [
+            "command"
+          ]
+        }
+      ],
+      "phrases" : [
+        "close"
+      ]
+    },
+    {
+      "actions" : [
+        {
+          "key" : "w",
+          "kind" : "press_key",
+          "modifiers" : [
+            "command",
+            "option"
+          ]
+        }
+      ],
+      "phrases" : [
+        "close all"
+      ]
+    },
+    {
+      "actions" : [
+        {
+          "kind" : "menu_item",
+          "title" : "Edit > Emoji & Symbols"
+        }
+      ],
+      "phrases" : [
+        "emoji symbols"
+      ]
+    },
+    {
+      "actions" : [
+        {
+          "key" : "h",
+          "kind" : "press_key",
+          "modifiers" : [
+            "command",
+            "option"
+          ]
+        }
+      ],
+      "phrases" : [
+        "hide others"
+      ]
+    },
+    {
+      "actions" : [
+        {
+          "key" : "m",
+          "kind" : "press_key",
+          "modifiers" : [
+            "command",
+            "option"
+          ]
+        }
+      ],
+      "phrases" : [
+        "minimize all"
+      ]
+    },
+    {
+      "actions" : [
+        {
+          "key" : "o",
+          "kind" : "press_key",
+          "modifiers" : [
+            "command"
+          ]
+        }
+      ],
+      "phrases" : [
+        "open"
+      ]
+    },
+    {
+      "actions" : [
+        {
+          "key" : "q",
+          "kind" : "press_key",
+          "modifiers" : [
+            "command"
+          ]
+        }
+      ],
+      "phrases" : [
+        "quit system info",
+        "quit system information"
+      ]
+    },
+    {
+      "actions" : [
+        {
+          "key" : "n",
+          "kind" : "press_key",
+          "modifiers" : [
+            "command"
+          ]
+        }
+      ],
+      "phrases" : [
+        "show report",
+        "show system report"
+      ]
+    },
+    {
+      "actions" : [
+        {
+          "kind" : "menu_item",
+          "title" : "Edit > Start Dictation…"
+        }
+      ],
+      "phrases" : [
+        "start dictation"
+      ]
+    },
+    {
+      "actions" : [
+        {
+          "kind" : "menu_item",
+          "title" : "Help > System Information Help"
+        }
+      ],
+      "phrases" : [
+        "system info help",
+        "system information help"
+      ]
+    },
+    {
+      "actions" : [
+        {
+          "kind" : "menu_item",
+          "title" : "Window > Zoom All"
+        }
+      ],
+      "phrases" : [
+        "zoom all"
+      ]
+    }
+  ],
+  "format" : 1,
+  "id" : "com-apple-systemprofiler",
+  "name" : "System Information",
+  "version" : "1.0.0"
+}
