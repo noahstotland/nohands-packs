@@ -1,7 +1,19 @@
 {
   "format": 1,
-  "serial": 1797370590,
+  "serial": 1797388428,
   "packs": [
+    {
+      "id": "com-apple-systemprofiler",
+      "name": "System Information",
+      "author": "NoHands (local model)",
+      "version": "1.0.0",
+      "description": "",
+      "bundleIDs": [
+        "com.apple.SystemProfiler"
+      ],
+      "url": "https://noahstotland.github.io/nohands-packs/packs/com-apple-systemprofiler-1.0.0.json",
+      "sha256": "ee86f9fa8e3998cc183480ca2ac99377d53b03c026526ae46c1d3eb350816799"
+    },
     {
       "id": "com-t3tools-t3code",
       "name": "T3 Code (Beta)",
